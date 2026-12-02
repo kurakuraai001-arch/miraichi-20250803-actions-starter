@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news074.html",
+      "title": "MCPサーバがスキルも提供する「Skills over MCP」　ClaudeとClaude Codeで何ができる？",
+      "processedAt": "2026-12-02T17:12:37.725Z"
+    },
+    {
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news040.html",
+      "title": "AIエージェントの利用量・コスト、IDまでを一元管理　「Kong Konnect」に6つの新機能",
+      "processedAt": "2026-12-02T17:12:37.725Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003644/",
+      "title": "NVIDIA「がんの新たな原因を解明する」オープンモデルを発表　「Nemotron 4」シリーズや同社初の意思決定モデルなども登場",
+      "processedAt": "2026-12-02T17:12:37.725Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003640/",
+      "title": "AWSからAIネイティブなオフィススイート　「Quick Docs」「Quick Sheets」「Quick Slides」提供へ",
+      "processedAt": "2026-12-02T17:12:37.725Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003635/",
+      "title": "Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に",
+      "processedAt": "2026-12-02T17:12:37.725Z"
+    },
+    {
       "url": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html",
       "title": "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減",
       "processedAt": "2026-12-01T10:19:01.703Z"
