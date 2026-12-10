@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html",
+      "title": "【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス",
+      "processedAt": "2026-12-10T10:06:18.703Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/business/articles/2612/10/news088.html",
+      "title": "経産省「高市政権はフィジカルAIを一丁目一番地に」　始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？",
+      "processedAt": "2026-12-10T10:06:18.703Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003911/",
+      "title": "Google AI Ultra利用枠で「Hermes Agent」「OpenClaw」など使えるように　27年1月9日までの試験提供",
+      "processedAt": "2026-12-10T10:06:18.703Z"
+    },
+    {
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news039.html",
+      "title": "「AIエージェント」を他社はどう生かしている？　全国62事例の「用途＆サービス名」Excelリスト",
+      "processedAt": "2026-12-10T10:06:18.703Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003892/",
+      "title": "マルチエージェントツール「Gemini agent」と「minis」がGoogle Workspaceに　法人向け各プランに順次展開",
+      "processedAt": "2026-12-10T10:06:18.703Z"
+    },
+    {
       "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/",
       "title": "Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能",
       "processedAt": "2026-12-09T06:19:36.310Z"
@@ -2474,31 +2499,6 @@
       "url": "https://atmarkit.itmedia.co.jp/ait/articles/2608/13/news008.html",
       "title": "［Python］Polars公式が「全部書き換えるな」と言う理由　pandasからの移行、3戦略",
       "processedAt": "2026-08-12T22:32:37.657Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/news/article/2608/12/2000000517/",
-      "title": "Google、折りたたみスマホ「Pixel 11 Pro Fold」発表　10％軽く、1mm薄くしつつ耐久性強化",
-      "processedAt": "2026-08-12T22:32:37.657Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/news/article/2608/12/2000000516/",
-      "title": "Google新スマホ「Pixel 11シリーズ」正式発表　「Gemini Intelligence」向けに設計　カメラも強化",
-      "processedAt": "2026-08-12T22:32:37.657Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260812-denmark-requires-oral-defenses-students-ai/",
-      "title": "AIによる学業不正撲滅のため「提出した筆記課題についての口頭試問」がデンマークの高校生に義務づけられる",
-      "processedAt": "2026-08-11T22:34:11.897Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260811-weight-loss-drugs-hair-loss-risk/",
-      "title": "マンジャロやオゼンピックなどダイエットに使われるGLP-1受容体作動薬は「ハゲ」のリスクを高める可能性",
-      "processedAt": "2026-08-11T22:34:11.897Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2608/10/news078.html",
-      "title": "2028年にSOCの人手対応、30％減へ　常態化する攻撃に企業は勝てるのか",
-      "processedAt": "2026-08-11T22:34:11.897Z"
     }
   ]
 }
