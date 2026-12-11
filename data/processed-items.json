@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
+      "title": "FANZA「成人向けAI画像生成サービス」開始　画風や色調も変更可能",
+      "processedAt": "2026-12-11T11:18:14.695Z"
+    },
+    {
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
+      "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始　仕事のやり方はどう変わる？",
+      "processedAt": "2026-12-11T11:18:14.695Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/",
+      "title": "日立とSakana AIがタッグ、「国産AI」産業適用へ　セキュリティとソブリンAIで協業",
+      "processedAt": "2026-12-11T11:18:14.695Z"
+    },
+    {
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html",
+      "title": "TOPPANがAI活用セキュリティ支援を提供、2030年度に10億円売り上げ目指す",
+      "processedAt": "2026-12-11T11:18:14.695Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
+      "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表　YouTubeの字幕も高精度に",
+      "processedAt": "2026-12-11T11:18:14.695Z"
+    },
+    {
       "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html",
       "title": "【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス",
       "processedAt": "2026-12-10T10:06:18.703Z"
@@ -2474,31 +2499,6 @@
       "url": "https://www.itmedia.co.jp/business/articles/2608/14/news053.html",
       "title": "“梅干し職人”のためツール自作　老舗漬物店のClaude活用、「チャット+コピペ」で成果を出せたワケ",
       "processedAt": "2026-08-13T22:33:08.070Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/aiplus/article/2608/14/2000000534/",
-      "title": "Google、「Gemini 3.7 Flash」公開　年内は半額の導入価格",
-      "processedAt": "2026-08-13T22:33:08.070Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/aiplus/article/2608/13/2000000529/",
-      "title": "Google、「Gemini」開発遅延で焦りか　共同創業者ブリン氏が“全力投球”促す",
-      "processedAt": "2026-08-13T22:33:08.070Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/news/article/2608/13/2000000520/",
-      "title": "SpaceXAI、「Grok 4.6」を発表　総合指標で「GPT-5.6 Sol Max」に並ぶと謳う",
-      "processedAt": "2026-08-12T22:32:37.657Z"
-    },
-    {
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2608/04/news002.html",
-      "title": "メルカリが明かす「Claude Code全社展開」「シャドーAI対策」を支える仕組み",
-      "processedAt": "2026-08-12T22:32:37.657Z"
-    },
-    {
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2608/13/news008.html",
-      "title": "［Python］Polars公式が「全部書き換えるな」と言う理由　pandasからの移行、3戦略",
-      "processedAt": "2026-08-12T22:32:37.657Z"
     }
   ]
 }
