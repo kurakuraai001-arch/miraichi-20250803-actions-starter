@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/",
+      "title": "「Claude for Outlook」正式提供　Excel、PowerPoint、Wordと出そろう",
+      "processedAt": "2026-12-17T02:04:53.071Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
+      "title": "Meta、「Muse Video 2」「Muse Image 2」公開　音声付き動画を最大30秒生成、長編動画の制作にも対応",
+      "processedAt": "2026-12-17T02:04:53.071Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
+      "title": "Google、「Gemini Live Duplex 1」発表　話しながら聞き、見て反応する全二重AIモデル",
+      "processedAt": "2026-12-17T02:04:53.071Z"
+    },
+    {
+      "url": "https://gigazine.net/news/20261217-state-ags-say-not-need-new-laws-frontier-ai/",
+      "title": "4つの州の司法長官がAlphabet・Anthropic・Google・OpenAI・Meta・SpaceX・Alibaba・DeepSeek・Moonshot AI・Z.aiを相手に訴訟を提起、最先端AIを規制するための法律は既に存在すると主張",
+      "processedAt": "2026-12-17T02:04:53.071Z"
+    },
+    {
+      "url": "https://gigazine.net/news/20261217-digiarty-christmas-ai-aiarty-videoproc/",
+      "title": "【期間限定最大77％オフ】動画の高画質化や背景透過に役立つDigiartyのAIツールを格安ゲット＆ハズレなしスロットを毎日回せるクリスマスキャンペーン開催中【Nintendo Switch 2当選チャンス有り】",
+      "processedAt": "2026-12-17T02:04:53.071Z"
+    },
+    {
       "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html",
       "title": "AIガバナンスを整備している企業は4割止まり　Gartner調査で判明した「最大の障壁」",
       "processedAt": "2026-12-16T09:42:07.959Z"
@@ -2474,31 +2499,6 @@
       "url": "https://www.itmedia.co.jp/enterprise/articles/2608/17/news071.html",
       "title": "「データがない」「スキルがない」「発想が広がらない」　味の素冷凍食品は“3つのない”をどう解消した？",
       "processedAt": "2026-08-17T22:16:31.437Z"
-    },
-    {
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2608/17/news020.html",
-      "title": "Claude、Codex、Qwen……そのAI用語、どう読む？　読み方クイズ30問",
-      "processedAt": "2026-08-16T22:14:20.167Z"
-    },
-    {
-      "url": "https://www.publickey1.jp/blog/26/aikitesurfcloudflare.html",
-      "title": "タブもテーマも拡張機能もないAI専用の超軽量ヘッドレスブラウザ「Kitesurf」、Cloudflareが発表",
-      "processedAt": "2026-08-16T22:14:20.167Z"
-    },
-    {
-      "url": "https://www.publickey1.jp/blog/26/delphi_13_community_edtionwindows_x86armmaciosandroid.html",
-      "title": "無料で使える「Delphi 13 Community Edtion」提供開始。Windows x86/Arm、Mac、iOS、Androidのネイティブアプリなど開発可能",
-      "processedAt": "2026-08-16T22:14:20.167Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260817-trigger-lightning-homemade-rocket/",
-      "title": "自家製ロケットを打ち上げて雷を誘導することはできるのか？",
-      "processedAt": "2026-08-16T22:14:20.167Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260815-dbgate/",
-      "title": "無料でMySQL・PostgreSQL・SQL Server・MongoDB・SQLiteなどのデータベースを操作できる「DbGate」、ブラウザ経由だけでなくWindows・Linux・Macアプリもあり",
-      "processedAt": "2026-08-15T22:13:09.502Z"
     }
   ]
 }
