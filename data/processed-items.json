@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html",
+      "title": "Markdownファイルが、AI時代の負債に？　Googleが提案する「ナレッジ標準化」の一手",
+      "processedAt": "2026-12-18T01:23:12.351Z"
+    },
+    {
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news057.html",
+      "title": "JEITA、2030年デジタル市場12.1兆ドル予測も　AI投資は「5年スパンで注視」",
+      "processedAt": "2026-12-18T01:23:12.351Z"
+    },
+    {
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news063.html",
+      "title": "三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか",
+      "processedAt": "2026-12-18T01:23:12.351Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004160/",
+      "title": "誰もがエージェントを使う時代へ　今年1年の「AIトレンド」を振り返る",
+      "processedAt": "2026-12-18T01:23:12.351Z"
+    },
+    {
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/",
       "title": "「Claude for Outlook」正式提供　Excel、PowerPoint、Wordと出そろう",
       "processedAt": "2026-12-17T02:04:53.071Z"
@@ -2478,26 +2498,6 @@
     {
       "url": "https://www.itmedia.co.jp/aiplus/article/2608/18/2000000571/",
       "title": "ChatGPTやClaudeの利用量とコストを一元管理、無料で使える法人向け新サービス　マネーフォワード",
-      "processedAt": "2026-08-17T22:16:31.437Z"
-    },
-    {
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2608/18/news045.html",
-      "title": "「AI進化の裏でモノづくりは30年止まっている」、直列工程を並列化する産業OS",
-      "processedAt": "2026-08-17T22:16:31.437Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/aiplus/article/2608/17/2000000567/",
-      "title": "人型ロボが“人間超え”――助走なしで高さ2mのジャンプ、時速45kmで走行も　中国Unitreeが開発中の新モデルを公開",
-      "processedAt": "2026-08-17T22:16:31.437Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/aiplus/article/2608/17/2000000441/",
-      "title": "なぜPFNは「国産AI」をゼロから開発するのか　担当者に聞く“自家製ならではの利点”",
-      "processedAt": "2026-08-17T22:16:31.437Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2608/17/news071.html",
-      "title": "「データがない」「スキルがない」「発想が広がらない」　味の素冷凍食品は“3つのない”をどう解消した？",
       "processedAt": "2026-08-17T22:16:31.437Z"
     }
   ]
