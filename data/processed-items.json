@@ -1,6 +1,11 @@
 {
   "items": [
     {
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/",
+      "title": "AI時代に必要なのは“スクショ力”だった　横スクロールもできる「FMV Mouse X」で見直すマウスの役割",
+      "processedAt": "2026-12-20T00:19:15.156Z"
+    },
+    {
       "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
       "title": "Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
       "processedAt": "2026-12-19T01:05:14.299Z"
@@ -2493,11 +2498,6 @@
     {
       "url": "https://atmarkit.itmedia.co.jp/ait/articles/2608/19/news004.html",
       "title": "【Pythonで学ぶデータ分析】対応のあるデータの母平均に差があるかどうかをベイズt検定で調べる ～ ホラー映画を観ると握力は上がるのか？",
-      "processedAt": "2026-08-18T22:15:56.306Z"
-    },
-    {
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2608/18/news055.html",
-      "title": "無料で読めるAIエージェントの実践ガイド、Googleが公開　基礎から本番実装まで学べる",
       "processedAt": "2026-08-18T22:15:56.306Z"
     }
   ]
