@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "url": "https://gigazine.net/news/20261229-gigazine-pc-smartphone-mail-client/",
+      "title": "みんなはメールをどんなアプリやクライアントで確認してる？年齢や使用するスマホで違いはあるのか調べてみた",
+      "processedAt": "2026-12-29T04:06:12.940Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/business/articles/2612/29/news014.html",
+      "title": "「Tenstorrent製チップを世界で最も多く保有」　なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか",
+      "processedAt": "2026-12-29T04:06:12.940Z"
+    },
+    {
       "url": "https://gigazine.net/news/20261228-adguard-vpn-windows-mac/",
       "title": "広告ブロックもできてWindowsやMacの通信を暗号化しセキュリティ確保できる「AdGuard VPN」使い方レビュー、アプリ内広告もブロック可能",
       "processedAt": "2026-12-28T01:54:49.159Z"
@@ -2489,16 +2499,6 @@
       "url": "https://gigazine.net/news/20260824-good-economy-financial-strain-powerlessness/",
       "title": "経済的に苦しい人は「国としては景気が良い」と考えているとより強い無力感を覚えるとの研究結果",
       "processedAt": "2026-08-23T22:14:14.954Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260824-gigazine-kindle-ranking-2026-07/",
-      "title": "文学賞受賞作が決まる仕組み・アニメ映画『花緑青が明ける日に』監督インタビューなどAmazonで売上トップ10のGIGAZINE記事ランキング2026年7月版はコレ！",
-      "processedAt": "2026-08-23T22:14:14.954Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260822-waymo-brain/",
-      "title": "Waymoがロボタクシーの性能向上のためカスタムASICチップを開発",
-      "processedAt": "2026-08-22T22:14:58.791Z"
     }
   ]
 }
