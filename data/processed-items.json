@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
+      "title": "米Google、「Gemini 4」の2モデルでコード流出　クラウドテスト環境への不正侵入で",
+      "processedAt": "2026-12-30T02:22:45.076Z"
+    },
+    {
+      "url": "https://gigazine.net/news/20261230-trace-act-open-ai-models/",
+      "title": "一部のオープンウェイトAIのダウンロードに氏名や電話番号の登録を義務付ける「TRACE法案」に反対の声",
+      "processedAt": "2026-12-30T02:22:45.076Z"
+    },
+    {
+      "url": "https://gigazine.net/news/20261230-most-beautiful-faces-2026/",
+      "title": "「世界で最も美しい顔ベスト100(2026年版)」画像全まとめ",
+      "processedAt": "2026-12-30T02:22:45.076Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news017.html",
+      "title": "半導体でかせぐ企業たち　ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒット記事】",
+      "processedAt": "2026-12-30T02:22:45.076Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news007.html",
+      "title": "ロボットが“空気”を読む!?　富士通が描く「空間を理解するフィジカルAI」の正体",
+      "processedAt": "2026-12-30T02:22:45.076Z"
+    },
+    {
       "url": "https://gigazine.net/news/20261229-gigazine-pc-smartphone-mail-client/",
       "title": "みんなはメールをどんなアプリやクライアントで確認してる？年齢や使用するスマホで違いはあるのか調べてみた",
       "processedAt": "2026-12-29T04:06:12.940Z"
@@ -2474,31 +2499,6 @@
       "url": "https://atmarkit.itmedia.co.jp/ait/articles/2608/24/news049.html",
       "title": "ChatGPT、Gemini、Claude Sonnet 5の“最強”は？　「速度」と「安定性」を実測して比べてみた",
       "processedAt": "2026-08-24T22:17:55.377Z"
-    },
-    {
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2608/24/news048.html",
-      "title": "生成AIの品質を“AIで測る”――「LLM as a Judge」を機能させる3つの要素",
-      "processedAt": "2026-08-24T22:17:55.377Z"
-    },
-    {
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2608/24/news061.html",
-      "title": "ロボットの費用対効果が3年以内に人手を上回る――インテルが調査結果から洞察",
-      "processedAt": "2026-08-23T22:14:14.954Z"
-    },
-    {
-      "url": "https://www.publickey1.jp/blog/26/rustbun_14nodejsplaywrightvitestcpu.html",
-      "title": "Rustに移植された「Bun 1.4」正式リリース。Node.jsとの互換性向上でPlaywrightやvitestが動作、CPUとメモリの使用率が大幅改善、正規表現が高速化など",
-      "processedAt": "2026-08-23T22:14:14.954Z"
-    },
-    {
-      "url": "https://www.publickey1.jp/blog/26/slackaislack_code.html",
-      "title": "Slack上の開発チームの会話をAIエージェントが把握してコーディング。ドキュメント作成もする「Slack Code」登場",
-      "processedAt": "2026-08-23T22:14:14.954Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260824-good-economy-financial-strain-powerlessness/",
-      "title": "経済的に苦しい人は「国としては景気が良い」と考えているとより強い無力感を覚えるとの研究結果",
-      "processedAt": "2026-08-23T22:14:14.954Z"
     }
   ]
 }
