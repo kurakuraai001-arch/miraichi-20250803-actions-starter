@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
+      "title": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか　Gensparkの新デバイスを試す",
+      "processedAt": "2026-12-31T02:04:49.884Z"
+    },
+    {
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/",
+      "title": "池田泉州銀行が見直した営業データの残し方　「Excel転記」に頼らない仕組みとは",
+      "processedAt": "2026-12-31T02:04:49.884Z"
+    },
+    {
+      "url": "https://gigazine.net/news/20261231-cio-smartcoby-slim-ii-wireless-2-ss5k/",
+      "title": "iPhoneと同等の薄さでMagSafe対応なので背面にピタッと磁石でくっつく5000mAhの半固体モバイルバッテリー「SMARTCOBY SLIMⅡ Wireless2.0 SS5K」を使ってみた",
+      "processedAt": "2026-12-31T02:04:49.884Z"
+    },
+    {
       "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
       "title": "米Google、「Gemini 4」の2モデルでコード流出　クラウドテスト環境への不正侵入で",
       "processedAt": "2026-12-30T02:22:45.076Z"
@@ -2483,21 +2498,6 @@
     {
       "url": "https://www.itmedia.co.jp/aiplus/article/2608/24/2000000719/",
       "title": "【復旧済み】「Claude」で障害発生中",
-      "processedAt": "2026-08-24T22:17:55.377Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/aiplus/article/2608/24/2000000723/",
-      "title": "なぜいま30Bクラスのオープンモデルが“熱い”のか　「27BパラメータでOpus 4.6超え」も",
-      "processedAt": "2026-08-24T22:17:55.377Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2608/24/news075.html",
-      "title": "AIエージェント活用を阻む“予算の壁”　セールスフォースらの新機能は打開策になり得るか？",
-      "processedAt": "2026-08-24T22:17:55.377Z"
-    },
-    {
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2608/24/news049.html",
-      "title": "ChatGPT、Gemini、Claude Sonnet 5の“最強”は？　「速度」と「安定性」を実測して比べてみた",
       "processedAt": "2026-08-24T22:17:55.377Z"
     }
   ]
