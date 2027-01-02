@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "url": "https://gigazine.net/news/20270102-elecom-egg-mouse/",
+      "title": "手のひらにすっぽり収まる卵型のマウスにシリコン製の殻をかぶせて着せ替えられるエレコムの「EGG MOUSE」レビュー",
+      "processedAt": "2027-01-02T02:27:35.447Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/business/articles/2701/02/news002.html",
+      "title": "膨らむ“AIコスト“にご用心　「4つの問い」で分かるAI投資の判断軸とは",
+      "processedAt": "2027-01-02T02:27:35.447Z"
+    },
+    {
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
+      "title": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+      "processedAt": "2027-01-02T02:27:35.447Z"
+    },
+    {
+      "url": "https://gigazine.net/news/20270101-stone-skimming-cheating-scandal/",
+      "title": "世界石投げ選手権大会での不正行為スキャンダル",
+      "processedAt": "2027-01-02T02:27:35.447Z"
+    },
+    {
       "url": "https://gigazine.net/news/20270101-top-ten-games-2026/",
       "title": "2026年発売のプレイすべきゲーム10選",
       "processedAt": "2027-01-01T02:23:47.272Z"
@@ -2479,26 +2499,6 @@
       "url": "https://gigazine.net/news/20260828-anime-magazine-covers/",
       "title": "アニメ雑誌主要3誌の表紙を創刊号から確認できる「Anime Magazine Covers」",
       "processedAt": "2026-08-28T05:55:14.476Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260827-apple-officially-announces-iphone-event/",
-      "title": "Appleが発表イベント「Surprise and shine.」を9月10日2時に開催、新型iPhoneが登場か",
-      "processedAt": "2026-08-27T02:29:46.418Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260827-historic-el-nino-scientists-worried/",
-      "title": "「歴史的なエルニーニョ現象」が発生しつつある中で科学者は何が起きると予想しているのか？",
-      "processedAt": "2026-08-27T02:29:46.418Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/news/article/2608/27/2000000827/",
-      "title": "個人で契約したChatGPTに、会社の情報を入力していいの？　超初心者向けAI解説",
-      "processedAt": "2026-08-27T02:29:46.418Z"
-    },
-    {
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2608/26/news048.html",
-      "title": "「Jetson Orin Nano 2」は推論性能が2倍、エッジ生成AIもリアルタイム処理可能",
-      "processedAt": "2026-08-25T22:18:56.553Z"
     }
   ]
 }
